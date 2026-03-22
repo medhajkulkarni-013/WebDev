@@ -1,4 +1,4 @@
-// Suppose the function getData gets me data from the DB after 2 sec and i meed the data for id 1,2,3,4 that too one after the other i.e with a gap of 2 sec
+// Suppose the function getData gets me data from the DB after 2 sec and I need the data for id 1,2,3,4 that too one after the other i.e with a gap of 2 sec
 function getData(id, getNewData){
     setTimeout(() => {
         console.log(`Data ${id}`);
